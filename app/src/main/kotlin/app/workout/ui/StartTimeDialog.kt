@@ -1,4 +1,4 @@
-package sungbinland.workout.ui
+package app.workout.ui
 
 import android.app.Activity
 import android.app.Dialog

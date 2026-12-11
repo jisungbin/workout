@@ -1,4 +1,4 @@
-package sungbinland.workout.ui
+package app.workout.ui
 
 import android.app.Activity
 import android.app.Dialog
@@ -13,7 +13,7 @@ import android.widget.FrameLayout
 import android.widget.LinearLayout
 import android.widget.TextView
 import java.util.Locale
-import sungbinland.workout.domain.RestTimer
+import app.workout.domain.RestTimer
 
 // 완료 시에만 닫히며 onCompleted로 완료 이펙트를 위임한다.
 internal object RestTimerDialog {

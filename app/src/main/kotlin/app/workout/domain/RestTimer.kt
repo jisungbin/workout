@@ -1,4 +1,4 @@
-package sungbinland.workout.domain
+package app.workout.domain
 
 import android.os.SystemClock
 

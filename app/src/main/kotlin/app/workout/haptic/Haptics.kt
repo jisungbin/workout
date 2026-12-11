@@ -1,4 +1,4 @@
-package sungbinland.workout.haptic
+package app.workout.haptic
 
 import android.content.Context
 import android.os.VibrationEffect

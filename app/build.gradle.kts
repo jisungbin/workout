@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-  namespace = "sungbinland.app"
+  namespace = "app.workout"
   compileSdk = 37
 
   signingConfigs {
@@ -16,6 +16,7 @@ android {
   }
 
   defaultConfig {
+    applicationId = "app.workout"
     minSdk = 36
     targetSdk = 37
     versionCode = 10

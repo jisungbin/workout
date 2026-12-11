@@ -1,4 +1,4 @@
-# 성빈랜드
+# workout
 
 개인용 운동 보조 안드로이드 앱. 단일 화면에서 **매일 할 네 종목 입력 → 휴식 타이머 → 수행 세트 집계**를 빠르게 처리한다.
 
@@ -25,11 +25,11 @@
 단일 `:app` 모듈, 관심사별 패키지 분리.
 
 ```
-sungbinland.app                진입점
-sungbinland.workout.domain     운동 항목과 타이머 로직
-sungbinland.workout.data       오늘의 세트 집계 로컬 저장
-sungbinland.workout.haptic     진동
-sungbinland.workout.ui         화면 조립, 다이얼로그, 콘페티, 색상 토큰, 공용 뷰 헬퍼
+app.workout                진입점
+app.workout.domain     운동 항목과 타이머 로직
+app.workout.data       오늘의 세트 집계 로컬 저장
+app.workout.haptic     진동
+app.workout.ui         화면 조립, 다이얼로그, 콘페티, 색상 토큰, 공용 뷰 헬퍼
 ```
 
 

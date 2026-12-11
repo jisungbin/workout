@@ -1,4 +1,4 @@
-package sungbinland.workout.ui
+package app.workout.ui
 
 internal object Palette {
   const val BG: Int = 0xFFFAFAFA.toInt()

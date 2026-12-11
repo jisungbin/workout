@@ -1,4 +1,4 @@
-package sungbinland.workout.ui
+package app.workout.ui
 
 import android.content.Context
 import android.graphics.drawable.GradientDrawable

@@ -1,4 +1,4 @@
-package sungbinland.workout.event
+package app.workout.event
 
 import android.os.Handler
 import android.os.Looper

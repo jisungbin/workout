@@ -1,4 +1,4 @@
-package sungbinland.workout.ui
+package app.workout.ui
 
 import android.app.Activity
 import android.graphics.Color
@@ -25,13 +25,13 @@ import java.time.Instant
 import java.time.LocalTime
 import java.time.ZoneId
 import java.util.Locale
-import sungbinland.workout.data.SetCountStore
-import sungbinland.workout.domain.dailyExercises
-import sungbinland.workout.event.EventBus
-import sungbinland.workout.event.FirstSetChanged
-import sungbinland.workout.event.SetCountsChanged
-import sungbinland.workout.event.Subscription
-import sungbinland.workout.haptic.Haptics
+import app.workout.data.SetCountStore
+import app.workout.domain.dailyExercises
+import app.workout.event.EventBus
+import app.workout.event.FirstSetChanged
+import app.workout.event.SetCountsChanged
+import app.workout.event.Subscription
+import app.workout.haptic.Haptics
 
 private const val RED_AFTER_MILLIS: Long = 30 * 60_000L
 

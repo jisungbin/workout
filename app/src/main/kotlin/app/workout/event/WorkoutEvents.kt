@@ -1,4 +1,4 @@
-package sungbinland.workout.event
+package app.workout.event
 
 // 오늘 루틴의 종목별 완료 세트 수. todayExercises와 같은 순서.
 internal data class SetCountsChanged(val counts: List<Int>) : Event

@@ -1,9 +1,9 @@
-package sungbinland.app
+package app.workout
 
 import android.app.Activity
 import android.os.Bundle
-import sungbinland.workout.ui.WorkoutViewHandle
-import sungbinland.workout.ui.installWorkoutView
+import app.workout.ui.WorkoutViewHandle
+import app.workout.ui.installWorkoutView
 
 public class MainActivity : Activity() {
   private var handle: WorkoutViewHandle? = null
